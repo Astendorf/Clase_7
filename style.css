@@ -1,0 +1,43 @@
+/* 
+flexbox:
+    Un padre acomoda/ordena a sus hijos
+    Cuando el padre es una flexbox, sus hijops spm flex-items
+    Cuando un elemento es flex se habilitan las propiedades flexibles
+    Cuando un elemento es flexibles tiene ciertas configuracioes por defecto:
+        flex-direction: row (por defecto)
+     */
+
+* {
+    box-sizing: border-box;
+    margin: 0; 
+    padding: 0;
+}
+
+.padre{
+    /* vh: view port height (altura de la pantalla)
+    100vh = 100% de la altura de la pantalla
+    1vh = 1% de la altura de la pantalla
+    */
+    height: 100vh;
+    background-color: blueviolet;
+    display: flex; /* hacemos que le padre sea una flexbox */
+    flex-direction: row;
+}
+
+.hijo{
+    width: 200px;
+    height: 300px;
+    background-color: black
+}
+
+.hijo1{
+    background-color: yellow;
+}   
+
+.hijo2{
+    background-color: red;
+}
+
+.hijo3{
+    background-color: green;
+}
